@@ -2,7 +2,7 @@
 
 I design and build optical microscopes to image nanoscale transport in living and non-living systems. My main ongoing project is [The Plant Wiretap](https://brancoweissfellowship.org/fellow/ronceray/).
 
-Branco Weiss Fellow and MSCA fellow at [LP2N](https://www.lp2n.institutoptique.fr/), Institute of Optics (Cognet team) and [LBM](https://www.lbm.u-bordeaux.fr/), CNRS (Bayer group) in Bordeaux. PhD in Photonics, EPFL.
+Branco Weiss Fellow and MSCA fellow at [LP2N](https://www.lp2n.institutoptique.fr/), Institute of Optics (Cognet team), in close collaboration with [LBM](https://www.lbm.u-bordeaux.fr/), CNRS (Bayer group) in Bordeaux. PhD in Photonics, EPFL.
 
 #### Code and data from papers
 
